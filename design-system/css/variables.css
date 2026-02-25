@@ -1,0 +1,133 @@
+/* ==========================================================================
+   Job Notification App - Design System Variables
+   Premium SaaS Design System
+   ========================================================================== */
+
+:root {
+  /* --------------------------------------------------------------------------
+     COLOR SYSTEM
+     Maximum 4 colors across entire UI
+     -------------------------------------------------------------------------- */
+  
+  /* Background - Off-white, not pure white */
+  --color-bg-primary: #F7F6F3;
+  --color-bg-secondary: #FFFFFF;
+  --color-bg-tertiary: #EFEDE8;
+  
+  /* Primary Text - Near black */
+  --color-text-primary: #111111;
+  --color-text-secondary: #555555;
+  --color-text-tertiary: #888888;
+  --color-text-muted: #AAAAAA;
+  
+  /* Accent - Deep red */
+  --color-accent: #8B0000;
+  --color-accent-hover: #6B0000;
+  --color-accent-light: rgba(139, 0, 0, 0.08);
+  
+  /* Success - Muted green */
+  --color-success: #4A7C59;
+  --color-success-bg: rgba(74, 124, 89, 0.08);
+  
+  /* Warning - Muted amber */
+  --color-warning: #B8860B;
+  --color-warning-bg: rgba(184, 134, 11, 0.08);
+  
+  /* Error - Deep red variant */
+  --color-error: #8B0000;
+  --color-error-bg: rgba(139, 0, 0, 0.08);
+  
+  /* Borders - Subtle */
+  --color-border: #E0DED8;
+  --color-border-light: #EBE9E4;
+  --color-border-focus: #8B0000;
+  
+  /* --------------------------------------------------------------------------
+     TYPOGRAPHY SYSTEM
+     Headings: Serif, Body: Sans-serif
+     -------------------------------------------------------------------------- */
+  
+  /* Font Families */
+  --font-serif: 'Georgia', 'Times New Roman', serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'SF Mono', Monaco, 'Cascadia Code', monospace;
+  
+  /* Font Sizes */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-md: 1.125rem;     /* 18px */
+  --text-lg: 1.25rem;      /* 20px */
+  --text-xl: 1.5rem;       /* 24px */
+  --text-2xl: 2rem;        /* 32px */
+  --text-3xl: 2.5rem;      /* 40px */
+  --text-4xl: 3rem;        /* 48px */
+  
+  /* Font Weights */
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  
+  /* Line Heights */
+  --leading-tight: 1.3;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.8;
+  
+  /* Letter Spacing */
+  --tracking-tight: -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.02em;
+  --tracking-wider: 0.04em;
+  
+  /* --------------------------------------------------------------------------
+     SPACING SYSTEM
+     Only use: 8px, 16px, 24px, 40px, 64px
+     -------------------------------------------------------------------------- */
+  
+  --space-1: 0.5rem;   /* 8px */
+  --space-2: 1rem;     /* 16px */
+  --space-3: 1.5rem;   /* 24px */
+  --space-4: 2.5rem;   /* 40px */
+  --space-5: 4rem;     /* 64px */
+  
+  /* --------------------------------------------------------------------------
+     LAYOUT
+     -------------------------------------------------------------------------- */
+  
+  /* Max Widths */
+  --max-width-text: 720px;
+  --max-width-container: 1200px;
+  --max-width-narrow: 640px;
+  
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  
+  /* --------------------------------------------------------------------------
+     SHADOWS
+     Subtle only - no heavy shadows
+     -------------------------------------------------------------------------- */
+  
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 2px 4px rgba(0, 0, 0, 0.06);
+  
+  /* --------------------------------------------------------------------------
+     TRANSITIONS
+     150-200ms, ease-in-out, no bounce
+     -------------------------------------------------------------------------- */
+  
+  --transition-fast: 150ms ease-in-out;
+  --transition-normal: 200ms ease-in-out;
+  
+  /* --------------------------------------------------------------------------
+     Z-INDEX SCALE
+     -------------------------------------------------------------------------- */
+  
+  --z-base: 0;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 300;
+  --z-tooltip: 400;
+}

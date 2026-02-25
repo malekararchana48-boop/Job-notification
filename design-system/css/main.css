@@ -1,0 +1,34 @@
+/* ==========================================================================
+   Job Notification App - Design System
+   Main Entry Point
+   
+   A premium SaaS design system for the Job Notification App.
+   
+   DESIGN PHILOSOPHY:
+   - Calm, intentional, coherent, confident
+   - Not flashy, not playful, not hackathon-style
+   - No gradients, no glassmorphism, no neon colors, no animation noise
+   
+   COLOR SYSTEM:
+   - Background: #F7F6F3 (off-white)
+   - Primary text: #111111
+   - Accent: #8B0000 (deep red)
+   - Success: muted green
+   - Warning: muted amber
+   
+   TYPOGRAPHY:
+   - Headings: Serif font, large, confident, generous spacing
+   - Body: Clean sans-serif, 16-18px
+   - Line-height: 1.6-1.8
+   
+   SPACING SYSTEM:
+   - 8px, 16px, 24px, 40px, 64px
+   ========================================================================== */
+
+/* Import all design system modules */
+@import 'variables.css';
+@import 'reset.css';
+@import 'typography.css';
+@import 'layout.css';
+@import 'components.css';
+@import 'states.css';

@@ -1,0 +1,276 @@
+/* ==========================================================================
+   Job Notification App - Layout System
+   Global Layout Structure:
+   [Top Bar] → [Context Header] → [Primary Workspace (70%)] + [Secondary Panel (30%)] → [Proof Footer]
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   PAGE CONTAINER
+   -------------------------------------------------------------------------- */
+
+.page-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg-primary);
+}
+
+/* --------------------------------------------------------------------------
+   TOP BAR
+   - Left: App name
+   - Center: Progress indicator
+   - Right: Status badge
+   -------------------------------------------------------------------------- */
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--color-bg-secondary);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky);
+}
+
+.top-bar__brand {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-primary);
+  letter-spacing: var(--tracking-tight);
+}
+
+.top-bar__progress {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  letter-spacing: var(--tracking-wide);
+}
+
+.top-bar__status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+/* --------------------------------------------------------------------------
+   CONTEXT HEADER
+   - Large serif headline
+   - One-line subtext
+   - Clear purpose
+   -------------------------------------------------------------------------- */
+
+.context-header {
+  padding: var(--space-4) var(--space-3);
+  background-color: var(--color-bg-primary);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.context-header__content {
+  max-width: var(--max-width-container);
+  margin: 0 auto;
+}
+
+.context-header__headline {
+  font-family: var(--font-serif);
+  font-size: var(--text-3xl);
+  font-weight: var(--font-normal);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-1);
+}
+
+.context-header__subtext {
+  font-family: var(--font-sans);
+  font-size: var(--text-md);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-secondary);
+  max-width: var(--max-width-text);
+}
+
+/* --------------------------------------------------------------------------
+   MAIN WORKSPACE AREA
+   Primary Workspace (70%) + Secondary Panel (30%)
+   -------------------------------------------------------------------------- */
+
+.workspace {
+  flex: 1;
+  display: flex;
+  max-width: var(--max-width-container);
+  margin: 0 auto;
+  width: 100%;
+  padding: var(--space-3);
+  gap: var(--space-3);
+}
+
+/* Primary Workspace - 70% */
+.workspace__primary {
+  flex: 0 0 70%;
+  max-width: 70%;
+}
+
+/* Secondary Panel - 30% */
+.workspace__secondary {
+  flex: 0 0 30%;
+  max-width: 30%;
+}
+
+/* Responsive: Stack on smaller screens */
+@media (max-width: 900px) {
+  .workspace {
+    flex-direction: column;
+  }
+  
+  .workspace__primary,
+  .workspace__secondary {
+    flex: 1 1 auto;
+    max-width: 100%;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   PROOF FOOTER
+   Checklist style:
+   □ UI Built
+   □ Logic Working
+   □ Test Passed
+   □ Deployed
+   -------------------------------------------------------------------------- */
+
+.proof-footer {
+  padding: var(--space-3);
+  background-color: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border);
+}
+
+.proof-footer__content {
+  max-width: var(--max-width-container);
+  margin: 0 auto;
+}
+
+.proof-footer__title {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-text-tertiary);
+  margin-bottom: var(--space-2);
+}
+
+.proof-footer__checklist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.proof-footer__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.proof-footer__checkbox {
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.proof-footer__checkbox--checked {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.proof-footer__checkbox--checked::after {
+  content: '';
+  width: 5px;
+  height: 8px;
+  border: solid white;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg) translate(-1px, -1px);
+}
+
+/* --------------------------------------------------------------------------
+   SPACING UTILITIES
+   Only use: 8px, 16px, 24px, 40px, 64px
+   -------------------------------------------------------------------------- */
+
+/* Margin */
+.m-1 { margin: var(--space-1); }
+.m-2 { margin: var(--space-2); }
+.m-3 { margin: var(--space-3); }
+.m-4 { margin: var(--space-4); }
+.m-5 { margin: var(--space-5); }
+
+.mt-1 { margin-top: var(--space-1); }
+.mt-2 { margin-top: var(--space-2); }
+.mt-3 { margin-top: var(--space-3); }
+.mt-4 { margin-top: var(--space-4); }
+.mt-5 { margin-top: var(--space-5); }
+
+.mb-1 { margin-bottom: var(--space-1); }
+.mb-2 { margin-bottom: var(--space-2); }
+.mb-3 { margin-bottom: var(--space-3); }
+.mb-4 { margin-bottom: var(--space-4); }
+.mb-5 { margin-bottom: var(--space-5); }
+
+.ml-1 { margin-left: var(--space-1); }
+.ml-2 { margin-left: var(--space-2); }
+.ml-3 { margin-left: var(--space-3); }
+.ml-4 { margin-left: var(--space-4); }
+.ml-5 { margin-left: var(--space-5); }
+
+.mr-1 { margin-right: var(--space-1); }
+.mr-2 { margin-right: var(--space-2); }
+.mr-3 { margin-right: var(--space-3); }
+.mr-4 { margin-right: var(--space-4); }
+.mr-5 { margin-right: var(--space-5); }
+
+/* Padding */
+.p-1 { padding: var(--space-1); }
+.p-2 { padding: var(--space-2); }
+.p-3 { padding: var(--space-3); }
+.p-4 { padding: var(--space-4); }
+.p-5 { padding: var(--space-5); }
+
+.pt-1 { padding-top: var(--space-1); }
+.pt-2 { padding-top: var(--space-2); }
+.pt-3 { padding-top: var(--space-3); }
+.pt-4 { padding-top: var(--space-4); }
+.pt-5 { padding-top: var(--space-5); }
+
+.pb-1 { padding-bottom: var(--space-1); }
+.pb-2 { padding-bottom: var(--space-2); }
+.pb-3 { padding-bottom: var(--space-3); }
+.pb-4 { padding-bottom: var(--space-4); }
+.pb-5 { padding-bottom: var(--space-5); }
+
+.pl-1 { padding-left: var(--space-1); }
+.pl-2 { padding-left: var(--space-2); }
+.pl-3 { padding-left: var(--space-3); }
+.pl-4 { padding-left: var(--space-4); }
+.pl-5 { padding-left: var(--space-5); }
+
+.pr-1 { padding-right: var(--space-1); }
+.pr-2 { padding-right: var(--space-2); }
+.pr-3 { padding-right: var(--space-3); }
+.pr-4 { padding-right: var(--space-4); }
+.pr-5 { padding-right: var(--space-5); }
+
+/* Gap */
+.gap-1 { gap: var(--space-1); }
+.gap-2 { gap: var(--space-2); }
+.gap-3 { gap: var(--space-3); }
+.gap-4 { gap: var(--space-4); }
+.gap-5 { gap: var(--space-5); }

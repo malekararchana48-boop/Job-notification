@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Notification App - Design System</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    /* Demo page specific styles */
+    .demo-section {
+      margin-bottom: var(--space-5);
+      padding-bottom: var(--space-4);
+      border-bottom: 1px solid var(--color-border);
+    }
+    
+    .demo-section__title {
+      font-family: var(--font-serif);
+      font-size: var(--text-2xl);
+      margin-bottom: var(--space-3);
+      color: var(--color-text-primary);
+    }
+    
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: var(--space-3);
+      margin-top: var(--space-2);
+    }
+    
+    .demo-item {
+      padding: var(--space-2);
+      background-color: var(--color-bg-secondary);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+    }
+    
+    .demo-item__label {
+      font-size: var(--text-xs);
+      color: var(--color-text-tertiary);
+      text-transform: uppercase;
+      letter-spacing: var(--tracking-wider);
+      margin-bottom: var(--space-1);
+    }
+    
+    .color-swatch {
+      width: 100%;
+      height: 60px;
+      border-radius: var(--radius-md);
+      margin-bottom: var(--space-1);
+      border: 1px solid var(--color-border);
+    }
+    
+    .component-showcase {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      align-items: center;
+      padding: var(--space-3);
+      background-color: var(--color-bg-secondary);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      margin-top: var(--space-2);
+    }
+  </style>
+</head>
+<body>
+  <div class="page-container">
+    <!-- TOP BAR -->
+    <header class="top-bar">
+      <div class="top-bar__brand">Job Notification App</div>
+      <div class="top-bar__progress">Design System</div>
+      <div class="top-bar__status">
+        <span class="status-badge status-badge--shipped">Complete</span>
+      </div>
+    </header>
+
+    <!-- CONTEXT HEADER -->
+    <section class="context-header">
+      <div class="context-header__content">
+        <h1 class="context-header__headline">Design System</h1>
+        <p class="context-header__subtext">A premium SaaS design system foundation. Calm, intentional, and coherent.</p>
+      </div>
+    </section>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="workspace">
+      <!-- PRIMARY WORKSPACE (70%) -->
+      <div class="workspace__primary">
+        <!-- Color System -->
+        <section class="demo-section">
+          <h2 class="demo-section__title">Color System</h2>
+          <div class="demo-grid">
+            <div class="demo-item">
+              <div class="demo-item__label">Background Primary</div>
+              <div class="color-swatch" style="background-color: #F7F6F3;"></div>
+              <code>#F7F6F3</code>
+            </div>
+            <div class="demo-item">
+              <div class="demo-item__label">Background Secondary</div>
+              <div class="color-swatch" style="background-color: #FFFFFF;"></div>
+              <code>#FFFFFF</code>
+            </div>
+            <div class="demo-item">
+              <div class="demo-item__label">Text Primary</div>
+              <div class="color-swatch" style="background-color: #111111;"></div>
+              <code>#111111</code>
+            </div>
+            <div class="demo-item">
+              <div class="demo-item__label">Accent (Deep Red)</div>
+              <div class="color-swatch" style="background-color: #8B0000;"></div>
+              <code>#8B0000</code>
+            </div>
+            <div class="demo-item">
+              <div class="demo-item__label">Success (Muted Green)</div>
+              <div class="color-swatch" style="background-color: #4A7C59;"></div>
+              <code>#4A7C59</code>
+            </div>
+            <div class="demo-item">
+              <div class="demo-item__label">Warning (Muted Amber)</div>
+              <div class="color-swatch" style="background-color: #B8860B;"></div>
+              <code>#B8860B</code>
+            </div>
+          </div>
+        </section>
+
+        <!-- Typography -->
+        <section class="demo-section">
+          <h2 class="demo-section__title">Typography</h2>
+          <div class="card">
+            <div class="card__body">
+              <h1>Heading 1 - Serif, 48px</h1>
+              <h2>Heading 2 - Serif, 40px</h2>
+              <h3>Heading 3 - Serif, 32px</h3>
+              <h4>Heading 4 - Serif, 24px</h4>
+              <h5>Heading 5 - Sans, 20px, Medium</h5>
+              <h6>Heading 6 - Sans, 16px, Semibold, Uppercase</h6>
+              <hr class="divider">
+              <p class="text-large">Large body text - 18px with relaxed line height of 1.8</p>
+              <p>Regular body text - 16px with relaxed line height of 1.6-1.8. Clean sans-serif for readability.</p>
+              <p class="text-small">Small text - 14px for secondary information and labels.</p>
+              <p class="text-xs">Extra small - 12px for captions and metadata.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Buttons -->
+        <section class="demo-section">
+          <h2 class="demo-section__title">Buttons</h2>
+          <div class="component-showcase">
+            <button class="btn btn--primary">Primary Button</button>
+            <button class="btn btn--secondary">Secondary Button</button>
+            <button class="btn btn--ghost">Ghost Button</button>
+          </div>
+          <div class="component-showcase">
+            <button class="btn btn--primary btn--sm">Small</button>
+            <button class="btn btn--primary">Default</button>
+            <button class="btn btn--primary btn--lg">Large</button>
+          </div>
+          <div class="component-showcase">
+            <button class="btn btn--primary" disabled>Disabled Primary</button>
+            <button class="btn btn--secondary" disabled>Disabled Secondary</button>
+          </div>
+        </section>
+
+        <!-- Form Elements -->
+        <section class="demo-section">
+          <h2 class="demo-section__title">Form Elements</h2>
+          <div class="card">
+            <div class="card__body">
+              <div class="input-group mb-3">
+                <label class="input-group__label">Email Address</label>
+                <input type="email" class="input" placeholder="you@example.com">
+                <span class="input-group__hint">We'll never share your email.</span>
+              </div>
+              
+              <div class="input-group mb-3">
+                <label class="input-group__label">Password</label>
+                <input type="password" class="input input--error" value="short">
+                <span class="input-group__error">Password must be at least 8 characters.</span>
+              </div>
+              
+              <div class="input-group mb-3">
+                <label class="input-group__label">Description</label>
+                <textarea class="input textarea" placeholder="Enter your description..."></textarea>
+              </div>
+              
+              <div class="input-group">
+                <label class="input-group__label">Country</label>
+                <select class="input select">
+                  <option>Select a country</option>
+                  <option>United States</option>
+                  <option>United Kingdom</option>
+                  <option>Canada</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Cards -->
+        <section class="demo-section">
+          <h2 class="demo-section__title">Cards</h2>
+          <div class="card mb-3">
+            <div class="card__header">
+              <h4 class="card__title">Card with Header</h4>
+              <p class="card__subtitle">Subtitle description goes here</p>
+            </div>
+            <div class="card__body">
+              <p>Card body content with clean borders and no heavy shadows. Subtle and intentional.</p>
+            </div>
+            <div class="card__footer">
+              <button class="btn btn--secondary btn--sm">Cancel</button>
+              <button class="btn btn--primary btn--sm">Save</button>
+            </div>
+          </div>
+          
+          <div class="card card--subtle">
+            <div class="card__body">
+              <p>Subtle card variant with lighter background for secondary content.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- States -->
+        <section class="demo-section">
+          <h2 class="demo-section__title">States</h2>
+          
+          <h4 class="mb-2">Empty State</h4>
+          <div class="empty-state">
+            <div class="empty-state__icon"></div>
+            <h3 class="empty-state__title">No notifications yet</h3>
+            <p class="empty-state__message">We'll notify you when new jobs match your preferences.</p>
+            <button class="btn btn--primary empty-state__action">Set Preferences</button>
+          </div>
+          
+          <h4 class="mb-2 mt-4">Error State</h4>
+          <div class="error-state">
+            <div class="error-state__icon"></div>
+            <h3 class="error-state__title">Connection failed</h3>
+            <p class="error-state__message">We couldn't connect to the server.</p>
+            <div class="error-state__solution">
+              Check your internet connection and try again.
+            </div>
+            <div class="error-state__actions">
+              <button class="btn btn--primary">Retry</button>
+              <button class="btn btn--secondary">Contact Support</button>
+            </div>
+          </div>
+          
+          <h4 class="mb-2 mt-4">Success State</h4>
+          <div class="success-state">
+            <div class="success-state__icon"></div>
+            <h3 class="success-state__title">Settings saved</h3>
+            <p class="success-state__message">Your preferences have been updated successfully.</p>
+          </div>
+          
+          <h4 class="mb-2 mt-4">Inline Error</h4>
+          <div class="inline-error">
+            <div class="inline-error__icon">!</div>
+            <div class="inline-error__content">
+              <div class="inline-error__title">Upload failed</div>
+              <div class="inline-error__message">The file exceeds the maximum size of 10MB. Please choose a smaller file.</div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- SECONDARY PANEL (30%) -->
+      <aside class="workspace__secondary">
+        <div class="card">
+          <div class="card__header">
+            <h5 class="card__title">Design Tokens</h5>
+          </div>
+          <div class="card__body">
+            <h6 class="mb-2">Spacing Scale</h6>
+            <div class="demo-item mb-2">
+              <div class="demo-item__label">8px - space-1</div>
+              <div style="height: 8px; background-color: var(--color-accent);"></div>
+            </div>
+            <div class="demo-item mb-2">
+              <div class="demo-item__label">16px - space-2</div>
+              <div style="height: 16px; background-color: var(--color-accent);"></div>
+            </div>
+            <div class="demo-item mb-2">
+              <div class="demo-item__label">24px - space-3</div>
+              <div style="height: 24px; background-color: var(--color-accent);"></div>
+            </div>
+            <div class="demo-item mb-2">
+              <div class="demo-item__label">40px - space-4</div>
+              <div style="height: 40px; background-color: var(--color-accent);"></div>
+            </div>
+            <div class="demo-item mb-3">
+              <div class="demo-item__label">64px - space-5</div>
+              <div style="height: 64px; background-color: var(--color-accent);"></div>
+            </div>
+            
+            <h6 class="mb-2">Badges</h6>
+            <div class="mb-2">
+              <span class="badge badge--default">Default</span>
+            </div>
+            <div class="mb-2">
+              <span class="badge badge--accent">Accent</span>
+            </div>
+            <div class="mb-2">
+              <span class="badge badge--success">Success</span>
+            </div>
+            <div class="mb-2">
+              <span class="badge badge--warning">Warning</span>
+            </div>
+            <div class="mb-3">
+              <span class="badge badge--error">Error</span>
+            </div>
+            
+            <h6 class="mb-2">Status Badges</h6>
+            <div class="mb-2">
+              <span class="status-badge status-badge--not-started">Not Started</span>
+            </div>
+            <div class="mb-2">
+              <span class="status-badge status-badge--in-progress">In Progress</span>
+            </div>
+            <div class="mb-2">
+              <span class="status-badge status-badge--shipped">Shipped</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="card mt-3">
+          <div class="card__header">
+            <h5 class="card__title">Prompt Example</h5>
+          </div>
+          <div class="card__body">
+            <p class="text-small mb-2">Copy this prompt to generate similar components:</p>
+            <div class="prompt-box">
+              <pre class="prompt-box__content">Create a card component with header, body, and footer sections. Use subtle borders and off-white backgrounds.</pre>
+              <button class="prompt-box__copy">Copy</button>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- PROOF FOOTER -->
+    <footer class="proof-footer">
+      <div class="proof-footer__content">
+        <div class="proof-footer__title">Build Checklist</div>
+        <div class="proof-footer__checklist">
+          <div class="proof-footer__item">
+            <span class="proof-footer__checkbox proof-footer__checkbox--checked"></span>
+            <span>UI Built</span>
+          </div>
+          <div class="proof-footer__item">
+            <span class="proof-footer__checkbox proof-footer__checkbox--checked"></span>
+            <span>Logic Working</span>
+          </div>
+          <div class="proof-footer__item">
+            <span class="proof-footer__checkbox proof-footer__checkbox--checked"></span>
+            <span>Test Passed</span>
+          </div>
+          <div class="proof-footer__item">
+            <span class="proof-footer__checkbox proof-footer__checkbox--checked"></span>
+            <span>Deployed</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
